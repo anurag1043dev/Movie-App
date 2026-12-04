@@ -85,9 +85,11 @@ button:hover {
 /* Movie Grid */
 .movie-List {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  grid-template-columns: repeat(4, minmax(200px, 1fr));
   gap: 25px;
   margin-top: 40px;
+  padding: 0;
+  list-style: none;
 }
 
 /* Movie Card */

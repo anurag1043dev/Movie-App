@@ -44,9 +44,9 @@ const App = () => {
       {result && (
         <div>
           <h2>Search Results</h2>
-          <ul>
+          <ul className="movie-List">
             {result.Search.map((movie) => (
-              <li key={movie.ID}>
+              <li className="movie" key={movie.ID}>
                 <h3>{movie.Title}</h3>
                 <img src={movie.Poster} alt={movie.Title} />
                 <p>Year: {movie.Year}</p>
